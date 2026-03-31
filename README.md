@@ -1448,6 +1448,7 @@ An exceedingly easy-to-use pixel perfect orthographic camera script for 2D scene
 * [Resharper Unity](https://github.com/JetBrains/resharper-unity) - A proxy App to be able to open Unity 5 C# classes using the new Project Rider from Jetbrains, in Mac OS X.
 * [ProjectRider Unity](https://github.com/yonstorm/ProjectRider-Unity) - IntelliJ Project Rider integration for Unity.
 * [RiderProxy](https://github.com/siliconcat/RiderProxy) - Unity support for both ReSharper and Rider.
+* [Unity MCP](https://github.com/GameBooom/unity-mcp) - Connect AI coding agents to the Unity Editor with execute_code, screenshots, input simulation, resources, and Play Mode automation.
 * [Unity3DVim](https://github.com/NOSDuco/Unity3dVim) - Unity Vim Editor Integration for Linux.
 
 ## :sparkler: Rendering & Post-Processing <a name="rendering-and-post-processing"></a>
