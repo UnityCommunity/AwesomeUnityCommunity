@@ -498,6 +498,7 @@ Official resource: ![Official](UnityResource16x16.png)
 * [VRChat Counter](https://github.com/aytimothy/VRChat_Counter "") - A simple counter in VRChat that is network-friendly.
 * [VRCUnityStuffs](https://github.com/lukis101/VRCUnityStuffs "") - Collection of Unity shaders, scripts and prefabs oriented for usage in VRChat.
 * [VRMConverterForVRChat](https://github.com/esperecyan/VRMConverterForVRChat "")
+* [Almighty VRM & Avatar Performance Checker](https://github.com/founden-bot/almighty-vpm-vrm-tools "") - MIT Unity Editor VPM package (VCC/ALCOM) to inspect VRChat PC/Quest avatar rank, triangles, materials, and bones offline.
 
 ## Mixed Reality <a name="mixed-reality"></a>
 
